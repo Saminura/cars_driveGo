@@ -1,0 +1,2 @@
+import { Link, NavLink } from 'react-router-dom';
+export default function Navbar(){return <header className="navbar"><div className="container nav-inner"><Link to="/" className="logo">DRIVE<span>GO</span><i>®</i></Link><nav><NavLink to="/">Главная</NavLink><NavLink to="/catalog">Каталог</NavLink><a href="/#about">О нас</a><a href="/#contacts">Контакты</a></nav><Link className="nav-cta" to="/catalog">Выбрать авто <span>↗</span></Link></div></header>}
